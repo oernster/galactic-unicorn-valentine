@@ -59,6 +59,9 @@ Everything tunable is a named setting near the top of `main.py`:
 
 ## Other scenes for the same board
 
+- **Birthday:** a cake with candles to blow out and presents full of balloons.
+  [Repo](https://github.com/oernster/galactic-unicorn-birthday) |
+  [site](https://ernster.dev/galactic-unicorn-birthday/)
 - **Christmas:** Santa dancing between twinkling trees while a sleigh flies over.
   [Repo](https://github.com/oernster/galactic-unicorn-xmas) |
   [site](https://ernster.dev/galactic-unicorn-xmas/)
